@@ -1,4 +1,3 @@
 fn main() {
-    // println! 뒤에 붙은 '!'는 매크로라는 뜻입니다.
-    println!("안녕, 러스트! 공부를 시작합니다.");
+    println!("GitHub 테스트 성공!");
 }
